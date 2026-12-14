@@ -1,0 +1,6 @@
+{
+  "name": "আজিজের চিকিৎসা তহবিল | মানবিক আবেদন",
+  "description": "ব্লাড ক্যান্সারে আক্রান্ত এসএসসি ব্যাচ ২০১৩-এর বন্ধু আজিজের চিকিৎসার জন্য অর্থ সংগ্রহ, অনুদানের মাধ্যম ও দাতার তালিকা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
